@@ -30,10 +30,10 @@ __license__   = "MIT"
 - **Package name:** `plotsmith` (`v1.0.0`, `"type": "module"`, MIT License)
 - **Framework:** React `^19.0.1`, `react-dom` `^19.0.1`
 - **Bundler & Dev Server:** Vite `^8.3.0`, `@vitejs/plugin-react` `^6.1.1`
-- **Styling:** Tailwind CSS v4 (`tailwindcss` `^4.3.3`, `@tailwindcss/vite` `^4.3.3`, `autoprefixer` `^10.4.21`)
+- **Styling:** Tailwind CSS v4 (`tailwindcss` `^4.3.3`, `@tailwindcss/vite` `^4.3.3`)
 - **Icons:** `lucide-react` `^0.546.0`
-- **TypeScript & Tooling:** `typescript` `^7.0.2`, `esbuild` `^0.25.0`, `tsx` `^4.21.0`, `@types/react` `^19.3.0`, `@types/react-dom` `^19.3.0`, `@types/node` `^22.14.0`
-- **Template packages present in `package.json` (unused by PlotSmith's pure-SPA client runtime):** `@google/genai`, `express`, `dotenv`, `@types/express` (PlotSmith requires zero backend routes and zero API keys).
+- **TypeScript & Tooling:** `typescript` `^7.0.2`, `esbuild` `^0.25.0`, `@types/react` `^19.3.0`, `@types/react-dom` `^19.3.0`, `@types/node` `^22.14.0`
+- **Zero Backend / Zero API Keys:** PlotSmith is a pure client-side SPA requiring no backend server, no environment variables, and no API keys.
 
 ### 2.2 NPM Scripts
 ```json
