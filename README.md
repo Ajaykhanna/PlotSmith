@@ -6,6 +6,8 @@ An interactive, browser-based visual studio for crafting publication-ready **Mat
 
 All Python execution runs 100% locally in your browser via WebAssembly (Pyodide) with real `matplotlib`, `numpy`, and `pillow` (plus on-demand `pandas`, `scipy`, `scikit-learn`, and other Pyodide scientific packages)—no backend server, no API keys, and your datasets never leave your machine.
 
+![PlotSmith Interactive Matplotlib Studio Dashboard Preview](./docs/plotsmith-dashboard-preview.jpg)
+
 ---
 
 ## Features
