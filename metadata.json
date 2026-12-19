@@ -1,0 +1,6 @@
+{
+  "name": "BringYourMatPlotlib (BYMatPlot)",
+  "description": "Interactive Matplotlib visual studio with live in-browser Python execution, 60 FPS overlay editing, fenced code synchronization, and publication-grade export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
